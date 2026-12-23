@@ -1,0 +1,16 @@
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: lerobot | seed: 42 | device: cuda
+[collect_data] Episode 100/1000 saved | attempts: 101 | SR: 99.0% | avg_len: 45
+[collect_data] Episode 200/1000 saved | attempts: 202 | SR: 99.0% | avg_len: 45
+[collect_data] Episode 300/1000 saved | attempts: 305 | SR: 98.4% | avg_len: 45
+[collect_data] Episode 400/1000 saved | attempts: 405 | SR: 98.8% | avg_len: 43
+[collect_data] Episode 500/1000 saved | attempts: 507 | SR: 98.6% | avg_len: 44
+[collect_data] Episode 600/1000 saved | attempts: 608 | SR: 98.7% | avg_len: 44
+[collect_data] Episode 700/1000 saved | attempts: 708 | SR: 98.9% | avg_len: 43
+[collect_data] Episode 800/1000 saved | attempts: 810 | SR: 98.8% | avg_len: 44
+[collect_data] Episode 900/1000 saved | attempts: 911 | SR: 98.8% | avg_len: 44
+[collect_data] Episode 1000/1000 saved | attempts: 1011 | SR: 98.9% | avg_len: 45
+[collect_data] Done. Saved 1000 episodes (lerobot) to dataset/train_1k/ за 4522s
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: lerobot | seed: 100 | device: cuda
+[collect_data] Episode 100/200 saved | attempts: 101 | SR: 99.0% | avg_len: 42
+[collect_data] Episode 200/200 saved | attempts: 204 | SR: 98.0% | avg_len: 46
+[collect_data] Done. Saved 200 episodes (lerobot) to dataset/eval/ за 987s

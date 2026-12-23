@@ -1,0 +1,233 @@
+Device: cuda
+Loaded 1000 episodes, 44670 steps from dataset/train_1k
+Loaded 200 episodes, 9299 steps from dataset/eval
+'(MaxRetryError("HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Max retries exceeded with url: /xet-bridge-us/642db7ca8ce1f7427b879b93/c420bd2006a901259c14a3c9ecaee598270f43f96373bccb62c982e696f3c951?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.safetensors%3B+filename%3D%22model.safetensors%22%3B&user_id=public&xip=sTbusFrTJT0&X-Xet-Cas-Uid=public&Expires=1798029974&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjQyZGI3Y2E4Y2UxZjc0MjdiODc5YjkzL2M0MjBiZDIwMDZhOTAxMjU5YzE0YTNjOWVjYWVlNTk4MjcwZjQzZjk2MzczYmNjYjYyYzk4MmU2OTZmM2M5NTFcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3bW9kZWwuc2FmZXRlbnNvcnMlM0IrZmlsZW5hbWUlM0QlMjJtb2RlbC5zYWZldGVuc29ycyUyMiUzQiZ1c2VyX2lkPXB1YmxpYyZ4aXA9c1RidXNGclRKVDAmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5ODAyOTk3NH19fV19&Signature=MEQCIGfUWPq2rUcU3dBEENnmpCeTx0cqtKzoJEvye-TBTuxWAiAq0yrqYn3q~5vZLDvx3NfSxV0nAx4UpJzBzNrXoRSJkw__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1009)')))"), '(Request ID: bda877ea-44f0-4f32-b897-dac025d15a62)')' thrown while requesting GET https://huggingface.co/timm/resnet18.a1_in1k/resolve/main/model.safetensors
+WARNING:huggingface_hub.utils._http:'(MaxRetryError("HTTPSConnectionPool(host='us.aws.cdn.hf.co', port=443): Max retries exceeded with url: /xet-bridge-us/642db7ca8ce1f7427b879b93/c420bd2006a901259c14a3c9ecaee598270f43f96373bccb62c982e696f3c951?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.safetensors%3B+filename%3D%22model.safetensors%22%3B&user_id=public&xip=sTbusFrTJT0&X-Xet-Cas-Uid=public&Expires=1798029974&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjQyZGI3Y2E4Y2UxZjc0MjdiODc5YjkzL2M0MjBiZDIwMDZhOTAxMjU5YzE0YTNjOWVjYWVlNTk4MjcwZjQzZjk2MzczYmNjYjYyYzk4MmU2OTZmM2M5NTFcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3bW9kZWwuc2FmZXRlbnNvcnMlM0IrZmlsZW5hbWUlM0QlMjJtb2RlbC5zYWZldGVuc29ycyUyMiUzQiZ1c2VyX2lkPXB1YmxpYyZ4aXA9c1RidXNGclRKVDAmWC1YZXQtQ2FzLVVpZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5ODAyOTk3NH19fV19&Signature=MEQCIGfUWPq2rUcU3dBEENnmpCeTx0cqtKzoJEvye-TBTuxWAiAq0yrqYn3q~5vZLDvx3NfSxV0nAx4UpJzBzNrXoRSJkw__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1009)')))"), '(Request ID: bda877ea-44f0-4f32-b897-dac025d15a62)')' thrown while requesting GET https://huggingface.co/timm/resnet18.a1_in1k/resolve/main/model.safetensors
+Retrying in 1s [Retry 1/5].
+WARNING:huggingface_hub.utils._http:Retrying in 1s [Retry 1/5].
+
+Обучение: bc_1k
+  Train: 44670 steps | Eval: 9299 steps
+  Epochs: 100 | Batch: 64 | LR: 0.0001
+
+Epoch   1/100 | train_loss: 0.1362 | eval_loss: 0.0784 | 20s
+Epoch   2/100 | train_loss: 0.0695 | eval_loss: 0.0636 | 20s
+Epoch   3/100 | train_loss: 0.0543 | eval_loss: 0.0561 | 24s
+Epoch   4/100 | train_loss: 0.0448 | eval_loss: 0.0521 | 23s
+Epoch   5/100 | train_loss: 0.0379 | eval_loss: 0.0511 | 20s
+Epoch   6/100 | train_loss: 0.0326 | eval_loss: 0.0504 | 19s
+Epoch   7/100 | train_loss: 0.0288 | eval_loss: 0.0511 | 19s
+Epoch   8/100 | train_loss: 0.0255 | eval_loss: 0.0482 | 19s
+Epoch   9/100 | train_loss: 0.0224 | eval_loss: 0.0465 | 19s
+Epoch  10/100 | train_loss: 0.0201 | eval_loss: 0.0456 | 19s
+Epoch  11/100 | train_loss: 0.0188 | eval_loss: 0.0448 | 19s
+Epoch  12/100 | train_loss: 0.0170 | eval_loss: 0.0465 | 19s
+Epoch  13/100 | train_loss: 0.0156 | eval_loss: 0.0459 | 19s
+Epoch  14/100 | train_loss: 0.0144 | eval_loss: 0.0462 | 19s
+Epoch  15/100 | train_loss: 0.0135 | eval_loss: 0.0446 | 19s
+Epoch  16/100 | train_loss: 0.0127 | eval_loss: 0.0452 | 19s
+Epoch  17/100 | train_loss: 0.0119 | eval_loss: 0.0434 | 19s
+Epoch  18/100 | train_loss: 0.0113 | eval_loss: 0.0452 | 19s
+Epoch  19/100 | train_loss: 0.0106 | eval_loss: 0.0452 | 19s
+Epoch  20/100 | train_loss: 0.0103 | eval_loss: 0.0419 | 19s
+Epoch  21/100 | train_loss: 0.0099 | eval_loss: 0.0438 | 19s
+Epoch  22/100 | train_loss: 0.0092 | eval_loss: 0.0424 | 19s
+Epoch  23/100 | train_loss: 0.0085 | eval_loss: 0.0422 | 19s
+Epoch  24/100 | train_loss: 0.0084 | eval_loss: 0.0422 | 19s
+Epoch  25/100 | train_loss: 0.0083 | eval_loss: 0.0422 | 19s
+Epoch  26/100 | train_loss: 0.0078 | eval_loss: 0.0421 | 18s
+Epoch  27/100 | train_loss: 0.0074 | eval_loss: 0.0406 | 19s
+Epoch  28/100 | train_loss: 0.0070 | eval_loss: 0.0406 | 19s
+Epoch  29/100 | train_loss: 0.0069 | eval_loss: 0.0397 | 19s
+Epoch  30/100 | train_loss: 0.0065 | eval_loss: 0.0401 | 19s
+Epoch  31/100 | train_loss: 0.0064 | eval_loss: 0.0395 | 19s
+Epoch  32/100 | train_loss: 0.0063 | eval_loss: 0.0405 | 19s
+Epoch  33/100 | train_loss: 0.0060 | eval_loss: 0.0398 | 19s
+Epoch  34/100 | train_loss: 0.0057 | eval_loss: 0.0395 | 19s
+Epoch  35/100 | train_loss: 0.0055 | eval_loss: 0.0392 | 19s
+Epoch  36/100 | train_loss: 0.0059 | eval_loss: 0.0388 | 19s
+Epoch  37/100 | train_loss: 0.0051 | eval_loss: 0.0395 | 19s
+Epoch  38/100 | train_loss: 0.0050 | eval_loss: 0.0393 | 19s
+Epoch  39/100 | train_loss: 0.0050 | eval_loss: 0.0400 | 19s
+Epoch  40/100 | train_loss: 0.0051 | eval_loss: 0.0402 | 19s
+Epoch  41/100 | train_loss: 0.0048 | eval_loss: 0.0388 | 19s
+Epoch  42/100 | train_loss: 0.0052 | eval_loss: 0.0395 | 18s
+Epoch  43/100 | train_loss: 0.0045 | eval_loss: 0.0380 | 19s
+Epoch  44/100 | train_loss: 0.0042 | eval_loss: 0.0381 | 19s
+Epoch  45/100 | train_loss: 0.0042 | eval_loss: 0.0376 | 19s
+Epoch  46/100 | train_loss: 0.0042 | eval_loss: 0.0384 | 19s
+Epoch  47/100 | train_loss: 0.0042 | eval_loss: 0.0377 | 19s
+Epoch  48/100 | train_loss: 0.0040 | eval_loss: 0.0376 | 19s
+Epoch  49/100 | train_loss: 0.0041 | eval_loss: 0.0377 | 19s
+Epoch  50/100 | train_loss: 0.0038 | eval_loss: 0.0375 | 19s
+Epoch  51/100 | train_loss: 0.0038 | eval_loss: 0.0374 | 19s
+Epoch  52/100 | train_loss: 0.0039 | eval_loss: 0.0373 | 19s
+Epoch  53/100 | train_loss: 0.0036 | eval_loss: 0.0372 | 19s
+Epoch  54/100 | train_loss: 0.0035 | eval_loss: 0.0381 | 19s
+Epoch  55/100 | train_loss: 0.0034 | eval_loss: 0.0368 | 19s
+Epoch  56/100 | train_loss: 0.0034 | eval_loss: 0.0371 | 19s
+Epoch  57/100 | train_loss: 0.0034 | eval_loss: 0.0368 | 19s
+Epoch  58/100 | train_loss: 0.0033 | eval_loss: 0.0366 | 19s
+Epoch  59/100 | train_loss: 0.0033 | eval_loss: 0.0368 | 19s
+Epoch  60/100 | train_loss: 0.0031 | eval_loss: 0.0362 | 19s
+Epoch  61/100 | train_loss: 0.0031 | eval_loss: 0.0367 | 19s
+Epoch  62/100 | train_loss: 0.0030 | eval_loss: 0.0364 | 19s
+Epoch  63/100 | train_loss: 0.0029 | eval_loss: 0.0372 | 19s
+Epoch  64/100 | train_loss: 0.0031 | eval_loss: 0.0372 | 18s
+Epoch  65/100 | train_loss: 0.0029 | eval_loss: 0.0362 | 19s
+Epoch  66/100 | train_loss: 0.0028 | eval_loss: 0.0366 | 19s
+Epoch  67/100 | train_loss: 0.0032 | eval_loss: 0.0360 | 19s
+Epoch  68/100 | train_loss: 0.0027 | eval_loss: 0.0362 | 19s
+Epoch  69/100 | train_loss: 0.0026 | eval_loss: 0.0355 | 19s
+Epoch  70/100 | train_loss: 0.0029 | eval_loss: 0.0360 | 19s
+Epoch  71/100 | train_loss: 0.0033 | eval_loss: 0.0384 | 19s
+Epoch  72/100 | train_loss: 0.0031 | eval_loss: 0.0357 | 19s
+Epoch  73/100 | train_loss: 0.0023 | eval_loss: 0.0353 | 19s
+Epoch  74/100 | train_loss: 0.0023 | eval_loss: 0.0356 | 19s
+Epoch  75/100 | train_loss: 0.0024 | eval_loss: 0.0354 | 19s
+Epoch  76/100 | train_loss: 0.0024 | eval_loss: 0.0357 | 19s
+Epoch  77/100 | train_loss: 0.0024 | eval_loss: 0.0355 | 18s
+Epoch  78/100 | train_loss: 0.0023 | eval_loss: 0.0351 | 19s
+Epoch  79/100 | train_loss: 0.0023 | eval_loss: 0.0346 | 19s
+Epoch  80/100 | train_loss: 0.0023 | eval_loss: 0.0354 | 19s
+Epoch  81/100 | train_loss: 0.0022 | eval_loss: 0.0353 | 19s
+Epoch  82/100 | train_loss: 0.0022 | eval_loss: 0.0361 | 19s
+Epoch  83/100 | train_loss: 0.0022 | eval_loss: 0.0356 | 19s
+Epoch  84/100 | train_loss: 0.0022 | eval_loss: 0.0350 | 19s
+Epoch  85/100 | train_loss: 0.0021 | eval_loss: 0.0343 | 19s
+Epoch  86/100 | train_loss: 0.0021 | eval_loss: 0.0351 | 18s
+Epoch  87/100 | train_loss: 0.0026 | eval_loss: 0.0359 | 19s
+Epoch  88/100 | train_loss: 0.0022 | eval_loss: 0.0351 | 19s
+Epoch  89/100 | train_loss: 0.0019 | eval_loss: 0.0351 | 19s
+Epoch  90/100 | train_loss: 0.0018 | eval_loss: 0.0347 | 19s
+Epoch  91/100 | train_loss: 0.0019 | eval_loss: 0.0350 | 18s
+Epoch  92/100 | train_loss: 0.0019 | eval_loss: 0.0345 | 19s
+Epoch  93/100 | train_loss: 0.0019 | eval_loss: 0.0345 | 19s
+Epoch  94/100 | train_loss: 0.0019 | eval_loss: 0.0349 | 19s
+Epoch  95/100 | train_loss: 0.0019 | eval_loss: 0.0350 | 19s
+Epoch  96/100 | train_loss: 0.0021 | eval_loss: 0.0436 | 19s
+Epoch  97/100 | train_loss: 0.0022 | eval_loss: 0.0342 | 19s
+Epoch  98/100 | train_loss: 0.0016 | eval_loss: 0.0341 | 19s
+Epoch  99/100 | train_loss: 0.0017 | eval_loss: 0.0345 | 19s
+Epoch 100/100 | train_loss: 0.0017 | eval_loss: 0.0343 | 18s
+
+Checkpoint saved: logs/bc_1k/checkpoints/last.pt
+Best checkpoint: logs/bc_1k/checkpoints/best.pt (epoch 98, eval_loss=0.0341)
+Device: cuda
+Model: bc
+Checkpoint: logs/bc_1k/checkpoints/best.pt
+Episodes: 50
+Seed: 999
+
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /timm/resnet18.a1_in1k/resolve/main/model.safetensors (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1009)')))"), '(Request ID: 30acabb3-9a83-4686-87f8-c19fd069cd63)')' thrown while requesting HEAD https://huggingface.co/timm/resnet18.a1_in1k/resolve/main/model.safetensors
+Retrying in 1s [Retry 1/5].
+Episode 1/50: success (51 steps)
+Episode 2/50: success (87 steps)
+Episode 3/50: success (48 steps)
+Episode 4/50: success (184 steps)
+Episode 5/50: success (22 steps)
+Episode 6/50: fail — cube dropped after lift (600 steps)
+Episode 7/50: success (105 steps)
+Episode 8/50: success (282 steps)
+Episode 9/50: success (28 steps)
+Episode 10/50: success (31 steps)
+Episode 11/50: success (54 steps)
+Episode 12/50: success (26 steps)
+Episode 13/50: success (127 steps)
+Episode 14/50: success (25 steps)
+Episode 15/50: success (75 steps)
+Episode 16/50: fail — cube not lifted (600 steps)
+Episode 17/50: fail — cube dropped after lift (600 steps)
+Episode 18/50: success (68 steps)
+Episode 19/50: success (149 steps)
+Episode 20/50: fail — cube dropped after lift (600 steps)
+Episode 21/50: success (21 steps)
+Episode 22/50: success (379 steps)
+Episode 23/50: success (27 steps)
+Episode 24/50: fail — cube dropped after lift (600 steps)
+Episode 25/50: fail — cube dropped after lift (600 steps)
+Episode 26/50: success (163 steps)
+Episode 27/50: success (98 steps)
+Episode 28/50: success (25 steps)
+Episode 29/50: fail — cube dropped after lift (600 steps)
+Episode 30/50: fail — cube dropped after lift (600 steps)
+Episode 31/50: success (30 steps)
+Episode 32/50: success (63 steps)
+Episode 33/50: fail — cube dropped after lift (600 steps)
+Episode 34/50: success (263 steps)
+Episode 35/50: success (71 steps)
+Episode 36/50: success (251 steps)
+Episode 37/50: success (129 steps)
+Episode 38/50: success (201 steps)
+Episode 39/50: fail — cube dropped after lift (600 steps)
+Episode 40/50: success (25 steps)
+Episode 41/50: success (29 steps)
+Episode 42/50: fail — cube dropped after lift (600 steps)
+Episode 43/50: success (26 steps)
+Episode 44/50: success (369 steps)
+Episode 45/50: success (341 steps)
+Episode 46/50: fail — cube dropped after lift (600 steps)
+Episode 47/50: fail — cube dropped after lift (600 steps)
+Episode 48/50: success (237 steps)
+Episode 49/50: fail — cube dropped after lift (600 steps)
+Episode 50/50: success (99 steps)
+
+Success rate: 36/50 (72.0%)
+Device: cuda
+Model: rl
+Checkpoint: checkpoints/rl_expert.pt
+Episodes: 50
+Seed: 999
+
+Episode 1/50: success (26 steps)
+Episode 2/50: success (76 steps)
+Episode 3/50: success (27 steps)
+Episode 4/50: success (535 steps)
+Episode 5/50: success (21 steps)
+Episode 6/50: success (224 steps)
+Episode 7/50: success (77 steps)
+Episode 8/50: fail — cube not lifted (600 steps)
+Episode 9/50: success (28 steps)
+Episode 10/50: success (24 steps)
+Episode 11/50: success (26 steps)
+Episode 12/50: success (27 steps)
+Episode 13/50: success (26 steps)
+Episode 14/50: success (25 steps)
+Episode 15/50: success (23 steps)
+Episode 16/50: success (127 steps)
+Episode 17/50: success (58 steps)
+Episode 18/50: success (28 steps)
+Episode 19/50: success (29 steps)
+Episode 20/50: success (32 steps)
+Episode 21/50: success (21 steps)
+Episode 22/50: success (27 steps)
+Episode 23/50: success (24 steps)
+Episode 24/50: success (130 steps)
+Episode 25/50: success (83 steps)
+Episode 26/50: success (23 steps)
+Episode 27/50: success (28 steps)
+Episode 28/50: success (24 steps)
+Episode 29/50: success (112 steps)
+Episode 30/50: success (27 steps)
+Episode 31/50: success (28 steps)
+Episode 32/50: success (20 steps)
+Episode 33/50: success (27 steps)
+Episode 34/50: success (23 steps)
+Episode 35/50: success (63 steps)
+Episode 36/50: success (77 steps)
+Episode 37/50: success (23 steps)
+Episode 38/50: success (18 steps)
+Episode 39/50: success (23 steps)
+Episode 40/50: success (25 steps)
+Episode 41/50: success (30 steps)
+Episode 42/50: success (91 steps)
+Episode 43/50: success (26 steps)
+Episode 44/50: success (206 steps)
+Episode 45/50: success (31 steps)
+Episode 46/50: success (89 steps)
+Episode 47/50: success (57 steps)
+Episode 48/50: success (27 steps)
+Episode 49/50: success (39 steps)
+Episode 50/50: success (20 steps)
+
+Success rate: 49/50 (98.0%)
